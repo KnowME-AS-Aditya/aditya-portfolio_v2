@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aditya Ranjan Sahoo — Backend Engineer</title>
+  <meta name="description"
+    content="Backend engineer focused on building secure, scalable APIs, distributed services, and cloud-backed systems with predictable performance." />
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:title" content="Aditya Ranjan Sahoo — Backend Engineer" />
+  <meta property="og:description"
+    content="Backend engineer focused on building secure, scalable APIs, distributed services, and cloud-backed systems with predictable performance." />
+  <!-- Ensure the image is exactly 1200x630 pixels. Use the full absolute URL when deployed. -->
+  <meta property="og:image" content="https://yourdomain.com/og-image.webp" />
+
+  <!-- Twitter / X -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://yourdomain.com/" />
+  <meta property="twitter:title" content="Aditya Ranjan Sahoo — Backend Engineer" />
+  <meta property="twitter:description"
+    content="Backend engineer focused on building secure, scalable APIs, distributed services, and cloud-backed systems with predictable performance." />
+  <meta property="twitter:image" content="https://yourdomain.com/og-image.webp" />
+  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="/favicon/site.webmanifest" />
+
+  <!-- DNS Prefetch / Preconnect for Google Fonts -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonts: Space Grotesk (headings), Manrope (body), JetBrains Mono (mono) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@200..800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Preload LCP image (CRITICAL) -->
+  <link rel="preload" as="image" href="/portfolio2.webp" fetchpriority="high" />
+
+  <!-- Critical inline CSS (prevents FOUC) -->
+  <style>
+    /* Minimal reset */
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body,
+    #root {
+      height: 100%;
+      margin: 0;
+    }
+
+    /* Base theme + body font */
+    body {
+      font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 20%,
+          #EDE6DE 0%,
+          #E5DDD5 55%,
+          #DDD5CC 100%);
+      color: #8892b0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Headings */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Space Grotesk', system-ui, -apple-system,
+        BlinkMacSystemFont, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* Monospace / technical accents */
+    code,
+    pre,
+    kbd,
+    samp {
+      font-family: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+      font-weight: 500;
+    }
+
+    /* Prevent flash of unstyled content */
+    #root {
+      opacity: 0;
+      animation: fadeIn 0.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Prevent horizontal scroll during load */
+    html {
+      overflow-x: clip;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
