@@ -4,9 +4,7 @@ User-agent: *
 Allow: /
 
 # Host
-# Replace YOUR_DOMAIN.com with your actual domain when you know it
-# Host: https://YOUR_DOMAIN.com
+Host: https://aditya-portfolio-v2.vercel.app
 
 # Sitemap
-# If you ever create a sitemap.xml, uncomment and update the line below
-# Sitemap: https://YOUR_DOMAIN.com/sitemap.xml
+Sitemap: https://aditya-portfolio-v2.vercel.app/sitemap.xml
