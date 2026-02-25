@@ -247,12 +247,13 @@ Please add or update documentation for significant changes (README / ARCHITECTUR
 
 ## License
 
-Project is licensed under [].
+Project is licensed under [GNU Lesser LICENSE](https://github.com/KnowME-AS-Aditya/aditya-portfolio_v2/blob/main/LICENSE).
 
 ---
 
 Last updated: January 1, 2026
 
 Notes:
-- For a production README, replace the screenshot placeholders above with actual images from `./screenshots/`, add a demo URL, and add a LICENSE file if you want to permit reuse.
-- For tailored packaging of utilities (jackpot + gsap helpers), I can provide guidance or an initial extraction into a small library—ask and I'll draft it.
+- review current versions of api keys provider for services or better use firebase which will handle deployment and other facilities.
+
+HAPPY DEVELOPMENT and Building😉
