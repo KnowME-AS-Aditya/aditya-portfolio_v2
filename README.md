@@ -247,7 +247,7 @@ Please add or update documentation for significant changes (README / ARCHITECTUR
 
 ## License
 
-No license file detected in the repository. If you intend to make this project reusable by others, consider adding an OSI-approved license (for example MIT) or specify allowed usage of assets and attribution requirements.
+Project is licensed under [].
 
 ---
 
